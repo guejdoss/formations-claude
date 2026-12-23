@@ -260,7 +260,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 @media (max-width: 560px) { .cases, .modules, .offers, .facts { grid-auto-columns: 84%; } }
 .rail-nav { display: flex; justify-content: flex-end; gap: 8px; margin-top: 6px; }
 .rail-nav[hidden] { display: none; }
-.rail-nav button { width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 1.1rem; cursor: pointer; display: grid; place-items: center; }
+.rail-nav button { width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 1.1rem; cursor: pointer; display: grid; place-items: center; }
 .rail-nav button:disabled { opacity: .35; cursor: default; }
 .case-group + .case-group { margin-top: 28px; }
 .group-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 14px; }
@@ -485,7 +485,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="field">
           <label for="f-format">Format</label>
           <select id="f-format" name="format">
-            <option>Séance individuelle (100 € au lancement)</option>
+            <option>Séance individuelle (100 €)</option>
             <option>Pack 3 séances (390 €)</option>
             <option>Atelier d'équipe (790 €)</option>
             <option>Appel découverte (10 min, offert)</option>
@@ -548,7 +548,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 <footer>
   <div class="wrap">
-    <span>Einat Guedj · Formation à Claude · Paris et visio · <a href="https://www.linkedin.com/in/einat-guedj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://guejdoss.github.io/sites-web/">Sites web avec réservation</a></span>
+    <span>Einat Guedj · Formation à Claude · Paris et visio · <a href="https://www.linkedin.com/in/einat-guedj" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://guejdoss.github.io/sites-web/">Sites web avec réservation</a> · <a href="https://guejdoss.github.io/sites-web/studio/">Studio IA</a></span>
     <span>SIRET <span class="nw">107&nbsp;035&nbsp;206&nbsp;00013</span> · TVA non applicable, article 293 B du CGI</span>
     <details class="legal">
       <summary>Mentions légales</summary>
@@ -698,5 +698,8 @@ document.querySelectorAll(".cases, .modules, .offers, .facts").forEach(rail => {
 });
 </script>
 
+<!-- finitions : typographie française (espace insécable avant ? ! : ; ») et focus clavier visible -->
+<style>:where(a,button,summary,input,select,textarea):focus-visible{outline:2px solid currentColor;outline-offset:3px}</style>
+<script>(function(){if(!/^fr/i.test(document.documentElement.lang||''))return;function fix(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode())){var p=n.parentElement;if(!p||p.closest('script,style,textarea,code,pre'))continue;var v=n.nodeValue.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');if(v!==n.nodeValue)n.nodeValue=v;}}fix(document.body);})();</script>
 </body>
 </html>
